@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+html, body { height: 100%; }
+
+body {
+  @apply bg-[#05060a] text-zinc-100 selection:bg-brand-400/30 selection:text-white;
+  background-image: theme('backgroundImage.hero-gradient');
+  background-attachment: fixed;
+}
+
+.container-2xl {
+  @apply mx-auto px-6 sm:px-8 lg:px-12 max-w-7xl;
+}
+
+.glass {
+  @apply bg-white/5 backdrop-blur-md border border-white/10 shadow-[0_0_1px_rgba(255,255,255,0.2)];
+}
+
+.code {
+  @apply font-mono text-sm leading-6 text-zinc-300;
+}
